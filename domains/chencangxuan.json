@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "ChenCangXuan",
+    "email": "domains@chencangxuan.com"
+  },
+  "record": {
+    "NS": [
+      "ziggy.ns.cloudflare.com",
+      "johnathan.ns.cloudflare.com"
+    ]
+  },
+  "proxied": false
+}
